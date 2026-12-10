@@ -1,0 +1,178 @@
+{
+  "identity": {
+    "sha512": "338ff20cee6b9e161b097b13a77a6a82e24d01444aba32acde792cd292ddac0d10ebe68c613c8724fe8d48d57c00b56c25c47bdb89a089e9307e35a7d87f1cae",
+    "jsSafeName": "vdpf_iot.geojson",
+    "originalGisFileName": "vdpf_iot.geojson"
+  },
+  "originalGisFileName": "vdpf_iot.geojson",
+  "zip": {
+    "zipName": "vdpf_iot.zip",
+    "zipBaseName": "vdpf_iot",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-09_17:16:27",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\gsi\\originalZips\\VolcanicEvacuationRelatedFacilities\\vdpf_iot.zip",
+      "baseName": "vdpf_iot",
+      "jsSafeName": "vdpf_iot",
+      "crc32": 3267092052,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 3,
+        "largestEntry": {
+          "name": "ご利用上の注意.txt",
+          "mb": 0.0012254714965820312,
+          "sizeBytes": 1285
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "70d88ff310700e4932b0f2d1d4476912a9fc39aa4d29669ff3a2a8e0235a3412e7d7720e02be7c816d826e41a676d0e21fb707ab05aa1e4a65b8d5fd68389751"
+      }
+    }
+  },
+  "source": {
+    "fileName": "vdpf_iot.geojson",
+    "sha512": "338ff20cee6b9e161b097b13a77a6a82e24d01444aba32acde792cd292ddac0d10ebe68c613c8724fe8d48d57c00b56c25c47bdb89a089e9307e35a7d87f1cae",
+    "normalizedPath": "vdpf_iot.geojson",
+    "parseResults": null
+  },
+  "generatedAt": "2026-12-09_23:43:50",
+  "examiner": {
+    "generatedAtJST": "2026-12-09_23:43:50",
+    "file": "geojson\\vdpf_iot.geojson",
+    "sha512": "338ff20cee6b9e161b097b13a77a6a82e24d01444aba32acde792cd292ddac0d10ebe68c613c8724fe8d48d57c00b56c25c47bdb89a089e9307e35a7d87f1cae",
+    "ext": ".geojson",
+    "sizeBytes": 1017,
+    "over100Mb": false,
+    "crc32": 1001431726,
+    "sha256": "02f999d7e42cdad379126b329548a0862427f049be96dce9318d52906ad4a05a",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "vdpf_iot",
+    "sourceSha512": "338ff20cee6b9e161b097b13a77a6a82e24d01444aba32acde792cd292ddac0d10ebe68c613c8724fe8d48d57c00b56c25c47bdb89a089e9307e35a7d87f1cae",
+    "generatedAtJST": "2026-12-09_23:44:02",
+    "resultFilename": "vdpf_iot_validation.json",
+    "filenameChecks": {
+      "original": "vdpf_iot.geojson",
+      "safe": "vdpf_iot",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "vdpf_iot",
+      "full": {
+        "sizeMB": "0.00",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/gsi/temporary/valSrcDat/vdpf_iot.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "vdpf_iot",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "vdpf_iot",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "vdpf_iot",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "vdpf_iot.geojson",
+      "sha512": "338ff20cee6b9e161b097b13a77a6a82e24d01444aba32acde792cd292ddac0d10ebe68c613c8724fe8d48d57c00b56c25c47bdb89a089e9307e35a7d87f1cae",
+      "sha512_full": "338ff20cee6b9e161b097b13a77a6a82e24d01444aba32acde792cd292ddac0d10ebe68c613c8724fe8d48d57c00b56c25c47bdb89a089e9307e35a7d87f1cae",
+      "entrySizeBytes": 1017,
+      "mb": 0.0009698867797851562,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "vdpf_iot.geojson",
+          "fileName": "vdpf_iot.geojson",
+          "baseName": "vdpf_iot",
+          "ext": ".geojson",
+          "jsSafeBaseName": "vdpf_iot",
+          "jsSafeName": "vdpf_iot_geojson",
+          "sha512_slice": "338ff20cee6b9e161b097b13a77a6a82e24d01444aba32acde792cd292ddac0d10ebe68c613c8724fe8d48d57c00b56c25c47bdb89a089e9307e35a7d87f1cae",
+          "encoding": "UTF-8"
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "vdpf_iot_13421.pmtiles",
+      "generatedAt": "2026-12-09T14:44:00.000Z",
+      "sha512": "9ae4f345a0d279f045c6c7aecd944004b6a992df2d5aada249fb27fc4f6e511718742859bb0c560f326afcbf9b76326b3419f4ee210c2755f819f5862ec6ec73",
+      "fileSize": 22193
+    },
+    {
+      "fileName": "vdpf_iot_13421.gpkg.7z",
+      "generatedAt": "2026-12-09T14:44:03.346Z",
+      "sha512": "fb2cc73075677afe2b0c332ae5e10fa8f521e6f9ab5220a49d987d15a52252bc243eaac06b7d5e7d3aedb63b64696d3d4236b453b28abe23ecc8934e9864e25a",
+      "fileSize": 3944
+    },
+    {
+      "fileName": "vdpf_iot_13421.parquet.7z",
+      "generatedAt": "2026-12-09T14:44:03.737Z",
+      "sha512": "7a6794f0713fb9461691fc10e801ead91ad2381488e6327f1d2e621be1be51ab4a3051e2ede9be4060078a33e5e74fd53300082b1e3d02de9baf93ada7bbadbc",
+      "fileSize": 8346
+    },
+    {
+      "fileName": "vdpf_iot_13421.topojson.7z",
+      "generatedAt": "2026-12-09T14:44:03.737Z",
+      "sha512": "91bd4013f2890c2545abf0f79e67aecb4699bc238ef9a08d12bb2c72b5b6c0cf311b0a5ae4d75adff7e798473e8323e88ccd31ca7a6910edf160de20ad9d8a50",
+      "fileSize": 948
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": true,
+    "excludeCatalogJson": true,
+    "excludeViewerData": true,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-10T00:18:36.337+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T01:50:41.730+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T01:59:18.189+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T03:12:58.602+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T03:13:48.445+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T03:29:27.558+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T03:44:28.914+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T03:51:56.111+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T04:15:48.306+09:00",
+      "bytes": 5942328
+    },
+    {
+      "timestamp": "2026-12-11T05:16:54.370+09:00",
+      "bytes": 5942328
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_metadata\\paths.config.json"
+  },
+  "pagedDatasets": {}
+}

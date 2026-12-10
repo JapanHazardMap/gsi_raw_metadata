@@ -1,0 +1,178 @@
+{
+  "identity": {
+    "sha512": "840347461c1aa79b3046e179c78209431e8ca86434a32d713c13f44fd391532b3cd0be5273da32f1a8a9e2eda66fc72fdec04900b5857e5b992d6223605a333d",
+    "jsSafeName": "vdpf_nkn.geojson",
+    "originalGisFileName": "vdpf_nkn.geojson"
+  },
+  "originalGisFileName": "vdpf_nkn.geojson",
+  "zip": {
+    "zipName": "vdpf_nkn.zip",
+    "zipBaseName": "vdpf_nkn",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-09_17:16:30",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\gsi\\originalZips\\VolcanicEvacuationRelatedFacilities\\vdpf_nkn.zip",
+      "baseName": "vdpf_nkn",
+      "jsSafeName": "vdpf_nkn",
+      "crc32": 971909307,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 3,
+        "largestEntry": {
+          "name": "vdpf_nkn.geojson",
+          "mb": 0.0015878677368164062,
+          "sizeBytes": 1665
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "3d89299d9a63930833be98c12f4f0f01704d5be42f112faa97fe0460643995fd62303c5722d2a9e39cfc6396c539b920ad04b9816dfa7a44490122bac986f958"
+      }
+    }
+  },
+  "source": {
+    "fileName": "vdpf_nkn.geojson",
+    "sha512": "840347461c1aa79b3046e179c78209431e8ca86434a32d713c13f44fd391532b3cd0be5273da32f1a8a9e2eda66fc72fdec04900b5857e5b992d6223605a333d",
+    "normalizedPath": "vdpf_nkn.geojson",
+    "parseResults": null
+  },
+  "generatedAt": "2026-12-09_23:53:37",
+  "examiner": {
+    "generatedAtJST": "2026-12-09_23:53:37",
+    "file": "geojson\\vdpf_nkn.geojson",
+    "sha512": "840347461c1aa79b3046e179c78209431e8ca86434a32d713c13f44fd391532b3cd0be5273da32f1a8a9e2eda66fc72fdec04900b5857e5b992d6223605a333d",
+    "ext": ".geojson",
+    "sizeBytes": 1665,
+    "over100Mb": false,
+    "crc32": 2910132191,
+    "sha256": "08dc34c99edc34975b2b4b703a34cdfc8e0b202d80dce17a9f9d80802592c45a",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "vdpf_nkn",
+    "sourceSha512": "840347461c1aa79b3046e179c78209431e8ca86434a32d713c13f44fd391532b3cd0be5273da32f1a8a9e2eda66fc72fdec04900b5857e5b992d6223605a333d",
+    "generatedAtJST": "2026-12-09_23:53:49",
+    "resultFilename": "vdpf_nkn_validation.json",
+    "filenameChecks": {
+      "original": "vdpf_nkn.geojson",
+      "safe": "vdpf_nkn",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "vdpf_nkn",
+      "full": {
+        "sizeMB": "0.00",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/gsi/temporary/valSrcDat/vdpf_nkn.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "vdpf_nkn",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "vdpf_nkn",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "vdpf_nkn",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "vdpf_nkn.geojson",
+      "sha512": "840347461c1aa79b3046e179c78209431e8ca86434a32d713c13f44fd391532b3cd0be5273da32f1a8a9e2eda66fc72fdec04900b5857e5b992d6223605a333d",
+      "sha512_full": "840347461c1aa79b3046e179c78209431e8ca86434a32d713c13f44fd391532b3cd0be5273da32f1a8a9e2eda66fc72fdec04900b5857e5b992d6223605a333d",
+      "entrySizeBytes": 1665,
+      "mb": 0.0015878677368164062,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "vdpf_nkn.geojson",
+          "fileName": "vdpf_nkn.geojson",
+          "baseName": "vdpf_nkn",
+          "ext": ".geojson",
+          "jsSafeBaseName": "vdpf_nkn",
+          "jsSafeName": "vdpf_nkn_geojson",
+          "sha512_slice": "840347461c1aa79b3046e179c78209431e8ca86434a32d713c13f44fd391532b3cd0be5273da32f1a8a9e2eda66fc72fdec04900b5857e5b992d6223605a333d",
+          "encoding": "UTF-8"
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "vdpf_nkn_46304.pmtiles",
+      "generatedAt": "2026-12-09T14:53:47.000Z",
+      "sha512": "208eec14e4c39709743d914303a073db82090cf072862f51daf08e762d3f3531f039a25b26d6e6ade352d89807f3dd39869d3768f6223d7738e2bf3c954f42af",
+      "fileSize": 20908
+    },
+    {
+      "fileName": "vdpf_nkn_46304.gpkg.7z",
+      "generatedAt": "2026-12-09T14:53:50.743Z",
+      "sha512": "2ca6d808d9a0f0f11d935b0bf8989bf0518ff384cb80be34200a7fcf37e8d6748de8c84b6f3f558361a5d52cc25e0a47991435b97b1e577866ecc1e8809fd6cc",
+      "fileSize": 3975
+    },
+    {
+      "fileName": "vdpf_nkn_46304.parquet.7z",
+      "generatedAt": "2026-12-09T14:53:51.150Z",
+      "sha512": "af78efdcb387e5dd7c4169ec59752f65c0bdf574fae37c8b190ab55af59a7fc3cf7c799cd078b7fc8a0645f2d664ee8f28400d00410e96d05ba1d98d93886c2b",
+      "fileSize": 8502
+    },
+    {
+      "fileName": "vdpf_nkn_46304.topojson.7z",
+      "generatedAt": "2026-12-09T14:53:51.056Z",
+      "sha512": "c974ac264cca78b9001b150499e205379b156413c8249b61ed55c5ed319f7250772ea5d9c2647e13f08150d7f2d025d5fe72ed87d72c603b5fceb2bfb2b2a730",
+      "fileSize": 996
+    }
+  ]
+}

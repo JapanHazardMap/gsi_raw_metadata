@@ -1,0 +1,226 @@
+{
+  "identity": {
+    "sha512": "b9a96d7f5a210127de24561aa1f3ad5be1c49384d288303f450a4491cd1be22167151780e80c55574efa17689309ae1fdc5efb4d6174f05a17d6f00e97757931",
+    "jsSafeName": "vdpf_hks.geojson",
+    "originalGisFileName": "vdpf_hks.geojson"
+  },
+  "originalGisFileName": "vdpf_hks.geojson",
+  "zip": {
+    "zipName": "vdpf_hks.zip",
+    "zipBaseName": "vdpf_hks",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-09_17:16:26",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\gsi\\originalZips\\VolcanicEvacuationRelatedFacilities\\vdpf_hks.zip",
+      "baseName": "vdpf_hks",
+      "jsSafeName": "vdpf_hks",
+      "crc32": 1362447073,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 3,
+        "largestEntry": {
+          "name": "vdpf_hks.geojson",
+          "mb": 0.00676727294921875,
+          "sizeBytes": 7096
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "complexed",
+          "type": [
+            "UTF-8",
+            "SHIFT_JIS"
+          ]
+        },
+        "zipHash_full": "b335f7f19896ad33a54a19e6ef6ab55e0c8ad68240e173c1b872e086214846b21e19d50c307b1ae5ed0bcd1a914f9d00115b7f3a53ec310f417dfbaef753f157"
+      }
+    }
+  },
+  "source": {
+    "fileName": "vdpf_hks.geojson",
+    "sha512": "b9a96d7f5a210127de24561aa1f3ad5be1c49384d288303f450a4491cd1be22167151780e80c55574efa17689309ae1fdc5efb4d6174f05a17d6f00e97757931",
+    "normalizedPath": "vdpf_hks.geojson",
+    "parseResults": null
+  },
+  "generatedAt": "2026-12-09_23:42:47",
+  "examiner": {
+    "generatedAtJST": "2026-12-09_23:42:47",
+    "file": "geojson\\vdpf_hks.geojson",
+    "sha512": "b9a96d7f5a210127de24561aa1f3ad5be1c49384d288303f450a4491cd1be22167151780e80c55574efa17689309ae1fdc5efb4d6174f05a17d6f00e97757931",
+    "ext": ".geojson",
+    "sizeBytes": 7096,
+    "over100Mb": false,
+    "crc32": 3917586570,
+    "sha256": "25f056a776e6bd7b74e57ef32ecb7dc2764571ad6d7495f20e464b979482ef66",
+    "encoding": "UTF-8",
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": {
+    "base": "vdpf_hks",
+    "sourceSha512": "b9a96d7f5a210127de24561aa1f3ad5be1c49384d288303f450a4491cd1be22167151780e80c55574efa17689309ae1fdc5efb4d6174f05a17d6f00e97757931",
+    "generatedAtJST": "2026-12-09_23:43:04",
+    "resultFilename": "vdpf_hks_validation.json",
+    "filenameChecks": {
+      "original": "vdpf_hks.geojson",
+      "safe": "vdpf_hks",
+      "mojibakeDetected": true,
+      "mojibakeReason": "Filename contained mojibake; repaired via mojibakeAvoider"
+    },
+    "products": {
+      "full": {
+        "geojson": null,
+        "topojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "attrSlimmed": {
+        "geojson": null,
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      },
+      "geoSlimmed": {
+        "geojson": null,
+        "topojson": {
+          "slim": null
+        },
+        "pmtiles": null,
+        "gpkg": null,
+        "parquet": null
+      }
+    },
+    "counts": {
+      "generatedFiles": 0,
+      "validatedFiles": 0,
+      "skippedFiles": []
+    },
+    "geojson": {
+      "format": "geojson",
+      "base": "vdpf_hks",
+      "full": {
+        "sizeMB": "0.01",
+        "path": "E:/MyWorkspaces/pnpmManagedWS/TopoProject/Workspace/build/artifacts/gsi/temporary/valSrcDat/vdpf_hks.geojson"
+      },
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "topojson": null,
+    "pmtiles": {
+      "format": "pmtiles",
+      "base": "vdpf_hks",
+      "full": null,
+      "attrSlimmed": null,
+      "geoSlimmed": null
+    },
+    "gpkg": {
+      "format": "gpkg",
+      "base": "vdpf_hks",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "parquet": {
+      "format": "parquet",
+      "base": "vdpf_hks",
+      "full": null,
+      "geoSlimmed": null
+    },
+    "warnings": [],
+    "zipInfoEntry": {
+      "originalGisFileName": "vdpf_hks.geojson",
+      "sha512": "b9a96d7f5a210127de24561aa1f3ad5be1c49384d288303f450a4491cd1be22167151780e80c55574efa17689309ae1fdc5efb4d6174f05a17d6f00e97757931",
+      "sha512_full": "b9a96d7f5a210127de24561aa1f3ad5be1c49384d288303f450a4491cd1be22167151780e80c55574efa17689309ae1fdc5efb4d6174f05a17d6f00e97757931",
+      "entrySizeBytes": 7096,
+      "mb": 0.00676727294921875,
+      "over100": false,
+      "files": [
+        {
+          "normalizedPath": "vdpf_hks.geojson",
+          "fileName": "vdpf_hks.geojson",
+          "baseName": "vdpf_hks",
+          "ext": ".geojson",
+          "jsSafeBaseName": "vdpf_hks",
+          "jsSafeName": "vdpf_hks_geojson",
+          "sha512_slice": "f85c9c61e6b0883a3703ed846e169fef1c5962842e64e2502103c1ea2fedd27a758aae8e8f12461b0a2be2184485df6d83449fbaa5329d70655f6a2515ede7d7",
+          "encoding": "UTF-8"
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "fileName": "vdpf_hks_17210.pmtiles",
+      "generatedAt": "2026-12-09T14:43:02.000Z",
+      "sha512": "f0e5adadefb84e735c8e9d64c7629da95240ee397a5d616aa6083106b873683187d53274d0f2466d701736c6e0be605368257e02f2909f00a051fac6a03ef152",
+      "fileSize": 89252
+    },
+    {
+      "fileName": "vdpf_hks_17212.pmtiles",
+      "generatedAt": "2026-12-09T14:43:02.000Z",
+      "sha512": "dbff31fd72e981048d9f63a0f8197b7339246435cfc19d85c9bfaa4847f4d97063896d3d4973e573f1ae32322caf3676bc7fe9053068144e9a70584ded080910",
+      "fileSize": 19235
+    },
+    {
+      "fileName": "vdpf_hks_21604.pmtiles",
+      "generatedAt": "2026-12-09T14:43:02.000Z",
+      "sha512": "02acf406c390bacbb440d3867b515626dc7b084c76655ce67f7fda65b1c895e36daaefdb20ef766a54a1ad972c106150d35a2e4295e8f15b154bd8ae66664122",
+      "fileSize": 33718
+    },
+    {
+      "fileName": "vdpf_hks_17210.gpkg.7z",
+      "generatedAt": "2026-12-09T14:43:05.208Z",
+      "sha512": "ce35c7b037bdb072b6f8deb56dcf66e38eb1fd7bcbede3e9ab8489926b357d3fbd91d032a33f8f3d1201d02ea17f1f10b7d01e79ce3889bbcf2634d5be1d4d25",
+      "fileSize": 6127
+    },
+    {
+      "fileName": "vdpf_hks_17212.gpkg.7z",
+      "generatedAt": "2026-12-09T14:43:05.599Z",
+      "sha512": "e20c0bbb1ca00181df1e13e8d8beadc405c21ee0a1b2e06769f344fdda79b21cd0bc8d0cb4755b3847c378c2dac9b473ce6db001e745162735e0583633db74ad",
+      "fileSize": 4012
+    },
+    {
+      "fileName": "vdpf_hks_21604.gpkg.7z",
+      "generatedAt": "2026-12-09T14:43:05.568Z",
+      "sha512": "a183f7c3c70c1e7407b84b339185a99c83d7ca4ed1f8b5b76e375c9039601bd62aa2a1281555886fdbd8819e9ec7b6765960a64d59fabea5740b64db992f9136",
+      "fileSize": 4485
+    },
+    {
+      "fileName": "vdpf_hks_17210.parquet.7z",
+      "generatedAt": "2026-12-09T14:43:06.224Z",
+      "sha512": "d666c911dda4b42d24e28cc3ada21f2019fc098398f32a5d132999cfa68af99f0b36b7a970daed2aa449ff579fd363621e21fd8bc8e6c41927881e131d39a464",
+      "fileSize": 10936
+    },
+    {
+      "fileName": "vdpf_hks_17212.parquet.7z",
+      "generatedAt": "2026-12-09T14:43:06.474Z",
+      "sha512": "81f68dc3b5e8fceb5e445e54b0582f45c81484c6c571dabf011f06f26f07ce38de09b1541e6810f238a0635a3c792970be0328780ea338d8565a08b62f178868",
+      "fileSize": 8773
+    },
+    {
+      "fileName": "vdpf_hks_21604.parquet.7z",
+      "generatedAt": "2026-12-09T14:43:06.443Z",
+      "sha512": "c6d594306fa62ab87f1aff49c111b8e34dfc9dbeaebd824ceb55bb4f2cbb066506b2139f3372c4afcb6ab2f1e023ccd5db3522b6f6a90e8417f6378a36687731",
+      "fileSize": 9260
+    },
+    {
+      "fileName": "vdpf_hks_17210.topojson.7z",
+      "generatedAt": "2026-12-09T14:43:06.958Z",
+      "sha512": "49cd3cd0ac5b32344db3a31a0280e6cfbdc9e983ed2c3aca738eb478f9cdbf3475bbccbe30002a4c21e6aba6dbd3ff3ccf4a8eaba45d6701c3ef8a23f9192076",
+      "fileSize": 2569
+    },
+    {
+      "fileName": "vdpf_hks_17212.topojson.7z",
+      "generatedAt": "2026-12-09T14:43:07.224Z",
+      "sha512": "6d3bb69bf44023c616c529fcc90aefb269409c64ed41071a7b235163afd3256c6a13b41d3817e44849d21a8d83a45afc8f7b50332130f33ea7e73ea15157c101",
+      "fileSize": 1046
+    },
+    {
+      "fileName": "vdpf_hks_21604.topojson.7z",
+      "generatedAt": "2026-12-09T14:43:07.005Z",
+      "sha512": "c8af07a2c8b485a90da4c6bfabb44832e58f38b43af9e21046053204871f8efd990473d4c376a469cb0c66a6d9b2f69457df441d13b7891029be890cd6b01f0a",
+      "fileSize": 1335
+    }
+  ]
+}
